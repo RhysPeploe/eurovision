@@ -34,196 +34,196 @@
 2026,"Switzerland","Alice","Veronica Fusaro",NA,NA,NA,NA,NA,0,NA,2,"11","108",7,2.49692307692308,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",16,18,0,NA,NA,0.476190476190476
 2026,"Ukraine","Ridnym","Leleka","9","221",0,1,7,1,NA,2,"6","174",12,1.01333333333333,91.7857142857143,1,NA,1,"F",0,1,"English","Ukrainian",NA,NA,NA,NA,1,TRUE,0,0,"Eastern",20,30,4,NA,NA,1
 2026,"United Kingdom","Eins, Zwei, Drei","Look Mum No Computer","25","1",0,0,14,1,1,NA,NA,NA,NA,NA,297.666666666667,0,NA,1,"M",0,1,"English","German",NA,NA,NA,NA,1,TRUE,0,1,"Western",25,34,6,NA,NA,NA
-2025,"Albania","Zjerm","Shkodra Elektronike","8","218",0,1,26,1,0,1,"2","122",12,NA,NA,1,NA,0,"Mixed",0,2,"Albanian",NA,NA,NA,NA,NA,0,TRUE,0,1,"Southern",4,17,158,NA,NA,0.55
-2025,"Armenia","Survivor","Parg","20","72",0,0,18,1,0,2,"10","51",5,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",30,30,0,NA,NA,0.8125
-2025,"Australia","Milkshake Man","Go-Jo",NA,NA,NA,NA,NA,0,0,2,"11","41",1,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",17,21,15,NA,NA,0.777777777777778
-2025,"Austria","Wasted Love","JJ","1","436",1,1,9,1,0,2,"5","104",6,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Central",1,11,382,NA,NA,0.5625
-2025,"Azerbaijan","Run with U","Mamagama",NA,NA,NA,NA,NA,0,0,1,"15","7",10,NA,NA,0,NA,0,"M",0,3,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",32,18,0,NA,NA,0.8125
-2025,"Belgium","Strobe Lights","Red Sebastian",NA,NA,NA,NA,NA,0,0,1,"14","23",9,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",22,14,17,NA,NA,0.45
-2025,"Croatia","Poison Cake","Marko Bosnjak",NA,NA,NA,NA,NA,0,0,1,"12","28",14,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Southern",34,34,0,NA,NA,0.5
-2025,"Cyprus","Shh","Theo Evan",NA,NA,NA,NA,NA,0,0,1,"11","44",15,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"South-Eastern",27,27,0,NA,NA,0.631578947368421
-2025,"Czech Republic","Kiss Kiss Goodbye","Adonxs",NA,NA,NA,NA,NA,0,0,2,"12","29",12,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",14,19,34,NA,NA,0.416666666666667
-2025,"Denmark","Hallucination","Sissal","23","47",0,0,22,1,0,2,"8","61",11,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",15,3,31,NA,NA,0.6
-2025,"Estonia","Espresso Macchiato","Tommy Cash","3","356",1,1,3,1,0,1,"5","113",4,NA,NA,1,NA,1,"M",0,1,"Italian","English",NA,NA,NA,NA,1,FALSE,1,1,"Northern",18,24,85,NA,NA,0.5
-2025,"Finland","Ich komme","Erika Vikman","11","196",0,0,13,1,0,2,"3","115",16,NA,NA,1,NA,1,"F",0,1,"Finnish",NA,NA,NA,NA,NA,0,TRUE,1,0,"Northern",3,1,253,NA,NA,0.6
-2025,"France","Maman","Louane","7","230",0,1,24,1,1,NA,NA,NA,NA,NA,NA,0,NA,1,"F",0,1,"French",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",7,6,137,2,"Artistic Award, Media Award",NA
-2025,"Georgia","Freedom","Mariam Shengelia",NA,NA,NA,NA,NA,0,0,2,"15","28",10,NA,NA,0,NA,1,"F",0,1,"Georgian","English",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",37,37,0,NA,NA,0.5
-2025,"Germany","Baller","Abor & Tynna","15","151",0,0,16,1,1,NA,NA,NA,NA,NA,NA,1,NA,0,"Mixed",0,2,"German",NA,NA,NA,NA,NA,0,TRUE,1,1,"Central",8,13,44,NA,NA,NA
-2025,"Greece","Asteromata","Klavdia","6","231",0,1,17,1,0,2,"4","112",7,NA,NA,1,NA,1,"F",0,1,"Greek",NA,NA,NA,NA,NA,0,TRUE,1,1,"Southern",9,12,57,NA,NA,0.85
-2025,"Iceland","Roa","Vaeb","25","33",0,0,10,1,0,1,"6","97",1,NA,NA,1,NA,0,"M",0,2,"Icelandic",NA,NA,NA,NA,NA,0,TRUE,0,1,"Northern",26,5,0,NA,NA,0.55
-2025,"Ireland","Laika Party","Emmy",NA,NA,NA,NA,NA,0,0,2,"13","28",3,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",29,35,6,NA,NA,0.45
-2025,"Israel","New Day Will Rise","Yuval Raphael","2","357",1,1,4,1,0,2,"1","203",14,NA,NA,0,NA,1,"F",0,1,"English","French","Hebrew",NA,NA,NA,1,TRUE,0,0,"South-Eastern",21,31,58,NA,NA,0.65
-2025,"Italy","Volevo essere un duro","Lucio Corsi","5","256",1,1,14,1,1,NA,NA,NA,NA,NA,NA,1,NA,1,"M",0,1,"Italian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",20,26,8,NA,NA,NA
-2025,"Latvia","Bur man laimi","Tautumeitas","13","158",0,0,11,1,0,2,"2","130",4,NA,NA,1,NA,0,"F",0,6,"Latvian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",23,36,2,NA,NA,0.35
-2025,"Lithuania","Tavo akys","Katarsis","16","96",0,0,5,1,0,2,"6","103",8,NA,NA,1,NA,0,"Mixed",0,4,"Lithuanian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",16,28,1,NA,NA,0.65
-2025,"Luxembourg","La poupee monte le son","Laura Thorn","22","47",0,0,2,1,0,2,"7","62",13,NA,NA,1,NA,1,"F",0,1,"French",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",24,16,39,NA,NA,1
-2025,"Malta","Serving","Miriana Conte","17","91",0,0,20,1,0,2,"9","53",9,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",5,22,164,NA,NA,0.5
-2025,"Montenegro","Dobrodosli","Nina Zizic",NA,NA,NA,NA,NA,0,0,2,"16","12",2,NA,NA,1,NA,1,"F",1,1,"Montenegrin",NA,NA,NA,NA,NA,0,TRUE,0,1,"Southern",33,33,0,NA,NA,0.166666666666667
-2025,"Netherlands","C'est la vie","Claude","12","175",0,0,12,1,0,1,"3","121",13,NA,NA,0,NA,1,"M",0,1,"French","English",NA,NA,NA,NA,1,FALSE,1,1,"Western",10,4,278,NA,NA,0.5
-2025,"Norway","Lighter","Kyle Alessandro","18","89",0,0,1,1,0,1,"8","82",8,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",6,32,71,NA,NA,0.85
-2025,"Poland","Gaja","Justyna Steczkowska","14","156",0,0,15,1,0,1,"7","85",2,NA,NA,1,NA,1,"F",1,1,"Polish","English",NA,NA,NA,NA,1,TRUE,1,1,"Eastern",11,15,8,NA,NA,0.444444444444444
-2025,"Portugal","Deslocado","Napa","21","50",0,0,21,1,0,1,"9","56",7,NA,NA,1,NA,0,"M",0,5,"Portuguese",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",28,10,0,NA,NA,0.5
-2025,"San Marino","Tutta l'Italia","Gabry Ponte","26","27",0,0,25,1,0,1,"10","46",11,NA,NA,1,NA,1,"M",0,1,"Italian",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",25,23,36,NA,NA,0.214285714285714
-2025,"Serbia","Mila","Princ",NA,NA,NA,NA,NA,0,0,2,"14","28",15,NA,NA,1,NA,1,"M",0,1,"Serbian",NA,NA,NA,NA,NA,0,TRUE,0,0,"Southern",36,25,0,NA,NA,0.8125
-2025,"Slovenia","How Much Time Do We Have Left","Klemen",NA,NA,NA,NA,NA,0,0,1,"13","23",3,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",35,20,1,NA,NA,0.4
-2025,"Spain","Esa diva","Melody","24","37",0,0,6,1,1,NA,NA,NA,NA,NA,NA,1,NA,1,"F",0,1,"Spanish",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",13,8,136,NA,NA,NA
-2025,"Sweden","Bara bada bastu","KAJ","4","321",1,1,23,1,0,1,"4","118",6,NA,NA,1,NA,0,"M",0,3,"Swedish",NA,NA,NA,NA,NA,0,TRUE,1,0,"Northern",2,2,421,NA,NA,0.95
-2025,"Switzerland","Voyage","Zoe Me","10","214",0,1,19,1,1,NA,NA,NA,NA,NA,NA,0,NA,1,"F",0,1,"French",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",12,7,44,1,"Composer Award",0.45
-2025,"Ukraine","Bird of Pray","Ziferblat","9","218",0,1,7,1,0,1,"1","137",5,NA,NA,1,NA,0,"M",0,3,"Ukrainian","English",NA,NA,NA,NA,1,TRUE,0,0,"Eastern",19,29,1,NA,NA,1
-2025,"United Kingdom","What the Hell Just Happened?","Remember Monday","19","88",0,0,8,1,1,NA,NA,NA,NA,NA,NA,0,NA,0,"F",0,3,"English",NA,NA,NA,NA,NA,0,TRUE,0,1,"Western",31,9,7,NA,NA,NA
-2024,"Albania","Titan","Besa",NA,NA,NA,NA,NA,0,0,2,"15","14",2,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Southern",34,21,0,NA,NA,0.578947368421053
-2024,"Armenia","Jako","Ladaniva","8","183",NA,1,19,1,0,2,"3","137",8,NA,NA,0,NA,0,"Mixed",0,2,"Armenian",NA,NA,NA,NA,NA,0,TRUE,0,0,"South-Eastern",20,34,2,NA,NA,0.8
-2024,"Australia","One Milkali (One Blood)","Electric Fields",NA,NA,NA,NA,NA,0,0,1,"11","41",13,NA,NA,0,NA,0,"M",0,2,"English","Yankunytjatjara",NA,NA,NA,NA,1,TRUE,0,0,"Western",32,3,5,NA,NA,0.875
-2024,"Austria","We Will Rave","Kaleen","24","24",NA,NA,26,1,0,2,"9","46",6,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Central",9,27,129,NA,NA,0.533333333333333
-2024,"Azerbaijan","Ozunle apar","Fahree ft. Ilkin Dovlatov",NA,NA,NA,NA,NA,0,0,1,"14","11",12,NA,NA,0,NA,0,"M",0,2,"English","Azerbaijani",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",29,22,3,NA,NA,0.866666666666667
-2024,"Belgium","Before the Party's Over","Mustii",NA,NA,NA,NA,NA,0,0,2,"13","18",12,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",5,9,223,NA,NA,0.473684210526316
-2024,"Croatia","Rim Tim Tagi Dim","Baby Lasagna","2","547",1,1,23,1,0,1,"1","177",7,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Southern",3,12,356,1,"Media Award",0.470588235294118
-2024,"Cyprus","Liar","Silia Lapsis","15","78",NA,NA,20,1,0,1,"6","67",1,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"South-Eastern",19,35,4,NA,NA,0.611111111111111
-2024,"Czech Republic","Pedestal","Aiko",NA,NA,NA,NA,NA,0,0,2,"11","38",5,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",25,29,0,NA,NA,0.454545454545455
-2024,"Denmark","Sand","Saba",NA,NA,NA,NA,NA,0,0,2,"12","36",7,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",24,31,12,NA,NA,0.631578947368421
-2024,"Estonia","(Nendest) narkootikumidest ei tea me (kull) midagi","5miinust and Puuluup","20","37",NA,NA,9,1,0,2,"6","79",13,NA,NA,1,NA,0,"M",0,6,"Estonian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",21,28,5,NA,NA,0.473684210526316
-2024,"Finland","No Rules!","Windows95man","19","38",NA,NA,17,1,0,1,"7","59",10,NA,NA,1,NA,0,"M",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",28,14,0,NA,NA,0.578947368421053
-2024,"France","Mon amour","Slimane","4","445",1,1,25,1,1,NA,NA,NA,NA,NA,NA,0,NA,1,"M",0,1,"French",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",11,1,188,NA,NA,NA
-2024,"Georgia","Firefighter","Nutsa Buzaladze","21","34",NA,NA,24,1,0,2,"8","54",11,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",18,26,1,NA,NA,0.466666666666667
-2024,"Germany","Always on the Run","Isaak","12","117",NA,NA,3,1,1,NA,NA,NA,NA,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",31,2,0,NA,NA,NA
-2024,"Greece","Zari","Marina Satti","11","126",NA,NA,12,1,0,2,"5","86",3,NA,NA,0,NA,1,"F",0,1,"Greek",NA,NA,NA,NA,NA,0,TRUE,1,1,"Southern",4,37,91,NA,NA,0.842105263157895
-2024,"Iceland","Scared of Heights","Hera Bjork",NA,NA,NA,NA,NA,0,0,1,"15","3",8,NA,NA,1,NA,1,"F",1,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",36,25,0,NA,NA,0.578947368421053
-2024,"Ireland","Doomsday Blue","Bambie Thug","6","278",NA,1,10,1,0,1,"3","124",4,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",22,30,0,NA,NA,0.421052631578947
-2024,"Israel","Hurricane","Eden Golan","5","375",1,1,6,1,0,2,"1","194",14,NA,NA,1,NA,1,"F",0,1,"English","Hebrew",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",17,10,53,NA,NA,0.631578947368421
-2024,"Italy","La noia","Angelina Mango","7","268",NA,1,15,1,1,NA,NA,NA,NA,NA,NA,1,NA,1,"F",0,1,"Italian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",1,13,338,NA,NA,NA
-2024,"Latvia","Hollow","Dons","16","64",NA,NA,11,1,0,2,"7","72",9,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",35,17,0,NA,NA,0.315789473684211
-2024,"Lithuania","Luktelk","Silvester Belt","14","90",NA,NA,7,1,0,1,"4","119",3,NA,NA,1,NA,1,"M",0,1,"Lithuanian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",7,8,108,NA,NA,0.631578947368421
-2024,"Luxembourg","Fighter","Tali","13","103",NA,NA,4,1,0,1,"5","117",15,NA,NA,1,NA,1,"F",0,1,"French","English",NA,NA,NA,NA,1,TRUE,1,1,"Western",23,24,12,NA,NA,NA
-2024,"Malta","Loop","Sarah Bonnici",NA,NA,NA,NA,NA,0,0,2,"16","13",1,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",30,32,0,NA,NA,0.526315789473684
-2024,"Moldova","In the Middle","Natalia Barbu",NA,NA,NA,NA,NA,0,0,1,"13","20",11,NA,NA,1,NA,1,"F",1,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Eastern",37,33,0,NA,NA,0.684210526315789
-2024,"Netherlands","Europapa","Joost Klein",NA,NA,NA,NA,5,1,0,2,"2","182",16,NA,NA,0,NA,1,"M",0,1,"Dutch",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",6,5,96,NA,NA,0.473684210526316
-2024,"Norway","Ulveham","Gate","25","16",NA,NA,14,1,0,2,"10","43",15,NA,NA,1,NA,0,"Mixed",0,5,"Norwegian",NA,NA,NA,NA,NA,0,TRUE,0,1,"Northern",10,15,43,NA,NA,0.842105263157895
-2024,"Poland","The Tower","Luna",NA,NA,NA,NA,NA,0,0,1,"12","35",6,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",26,19,1,NA,NA,0.470588235294118
-2024,"Portugal","Grito","Iolanda","10","152",NA,1,18,1,0,1,"8","58",14,NA,NA,1,NA,1,"F",0,1,"Portuguese",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",27,36,0,NA,NA,0.470588235294118
-2024,"San Marino","0.46597222222222223","Megara",NA,NA,NA,NA,NA,0,0,2,"14","16",10,NA,NA,1,NA,0,"Mixed",0,4,"Spanish","English",NA,NA,NA,NA,1,FALSE,0,0,"Western",33,16,0,NA,NA,0.230769230769231
-2024,"Serbia","Ramonda","Teya Dora","17","54",NA,NA,16,1,0,1,"10","47",2,NA,NA,1,NA,1,"F",0,1,"Serbian",NA,NA,NA,NA,NA,0,TRUE,0,0,"Southern",13,23,7,NA,NA,0.8
-2024,"Slovenia","Veronika","Raiven","23","27",NA,NA,22,1,0,1,"9","51",9,NA,NA,0,NA,1,"F",0,1,"Slovene",NA,NA,NA,NA,NA,0,TRUE,1,1,"Central",15,18,10,NA,NA,0.368421052631579
-2024,"Spain","Zorra","Nebulossa","22","30",NA,NA,8,1,1,NA,NA,NA,NA,NA,NA,1,NA,0,"Mixed",0,2,"Spanish",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",14,11,103,NA,NA,NA
-2024,"Sweden","Unforgettable","Marcus & Martinus","9","174",NA,1,1,1,1,NA,NA,NA,NA,NA,NA,1,NA,0,"M",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",12,20,59,NA,NA,0.947368421052632
-2024,"Switzerland","The Code","Nemo","1","591",1,1,21,1,0,2,"4","132",4,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",2,6,290,2,"Artistic Award, Composer Award",0.421052631578947
-2024,"Ukraine","Teresa & Maria","Alyona Alyona & Jerry Heil","3","453",1,1,2,1,0,1,"2","173",5,NA,NA,1,NA,0,"F",0,2,"Ukrainian","English",NA,NA,NA,NA,1,TRUE,0,0,"Eastern",8,4,150,NA,NA,1
-2024,"United Kingdom","Dizzy","Olly Alexander","18","46",NA,NA,13,1,1,NA,NA,NA,NA,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,1,"Western",16,7,89,NA,NA,NA
-2023,"Albania","Duje","Albina & Familja Kelmendi","22","76",0,0,10,1,0,2,"9","83",14,NA,NA,1,NA,0,"Mixed",0,6,"Albanian",NA,NA,NA,NA,NA,0,TRUE,0,1,"Southern",29,29,0,NA,NA,0.555555555555556
-2023,"Armenia","Future Lover","Brunette","14","122",0,0,17,1,0,2,"6","99",2,NA,NA,0,NA,1,"F",0,1,"English","Armenian",NA,NA,NA,NA,1,FALSE,0,0,"South-Eastern",9,23,7,NA,NA,0.785714285714286
-2023,"Australia","Promise","Voyager","9","151",0,1,15,1,0,2,"1","149",16,NA,NA,0,NA,0,"Mixed",0,5,"English",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",17,12,3,NA,NA,0.857142857142857
-2023,"Austria","Who The Hell Is Edgar?","Teya & Salena","15","120",0,0,1,1,0,2,"2","137",13,NA,NA,0,NA,0,"F",0,2,"English","Italian",NA,NA,NA,NA,1,FALSE,1,0,"Central",4,8,228,NA,NA,0.5
-2023,"Azerbaijan","Tell Me More","TuralTuranX",NA,NA,NA,NA,NA,0,0,1,"14","4",12,NA,NA,0,NA,0,"M",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",35,33,4,NA,NA,0.928571428571429
-2023,"Belgium","Because Of You","Gustaph","7","182",0,1,16,1,0,2,"8","90",5,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",20,10,21,NA,NA,0.444444444444444
-2023,"Croatia","Mama SC!","Let 3","13","123",0,0,25,1,0,1,"8","76",7,NA,NA,1,NA,0,"M",0,6,"Croatian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Southern",26,34,1,NA,NA,0.4375
-2023,"Cyprus","Break A Broken Heart","Andrew Lambrou","12","126",0,0,7,1,0,2,"7","94",6,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"South-Eastern",18,31,14,NA,NA,0.588235294117647
-2023,"Czech Republic","My Sister's Crown","Vesna","10","129",0,1,14,1,0,1,"4","110",13,NA,NA,1,NA,0,"F",0,6,"English","Ukrainian","Czech","Bulgarian",NA,NA,1,FALSE,1,1,"Central",8,26,91,NA,NA,0.4
-2023,"Denmark","Breaking My Heart","Reiley",NA,NA,NA,NA,NA,0,0,2,"14","6",1,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",31,18,0,NA,NA,0.666666666666667
-2023,"Estonia","Bridges","Alika","8","168",0,1,12,1,0,2,"10","74",4,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",14,22,6,NA,NA,0.444444444444444
-2023,"Finland","Cha Cha Cha","Kaarija","2","526",1,1,13,1,0,1,"1","177",15,NA,NA,1,NA,1,"M",0,1,"Finnish",NA,NA,NA,NA,NA,0,TRUE,1,0,"Northern",1,2,394,NA,NA,0.555555555555556
-2023,"France","Evidemment","La Zarra","16","104",0,0,6,1,1,NA,NA,NA,NA,NA,NA,0,NA,1,"F",0,1,"French",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",5,1,302,NA,NA,NA
-2023,"Georgia","Echo","Iru",NA,NA,NA,NA,NA,0,0,2,"12","33",11,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",23,36,3,NA,NA,0.5
-2023,"Germany","Blood & Glitter","Lord of the Lost","26","18",0,0,21,1,1,NA,NA,NA,NA,NA,NA,1,NA,0,"M",0,6,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",22,24,2,NA,NA,NA
-2023,"Greece","What They Say","Victor Vernicos",NA,NA,NA,NA,NA,0,0,2,"13","14",8,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Southern",34,32,1,NA,NA,0.888888888888889
-2023,"Iceland","Power","Dilja",NA,NA,NA,NA,NA,0,0,2,"11","44",7,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",30,28,0,NA,NA,0.611111111111111
-2023,"Ireland","We Are One","Wild Youth",NA,NA,NA,NA,NA,0,0,1,"12","10",6,NA,NA,1,NA,0,"M",0,4,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",33,16,0,NA,NA,0.444444444444444
-2023,"Israel","Unicorn","Noa Kirel","3","362",1,1,23,1,0,1,"3","127",9,NA,NA,0,NA,1,"F",0,1,"English","Hebrew",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",6,17,83,NA,NA,0.611111111111111
-2023,"Italy","Due Vite","Marco Mengoni","4","350",1,1,11,1,1,NA,NA,NA,NA,NA,NA,1,NA,1,"M",1,1,"Italian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",12,11,226,1,"Composer Award",NA
-2023,"Latvia","Aija","Sudden Lights",NA,NA,NA,NA,NA,0,0,1,"11","34",4,NA,NA,1,NA,0,"M",0,4,"English","Latvian",NA,NA,NA,NA,1,TRUE,1,1,"Northern",21,19,0,NA,NA,0.333333333333333
-2023,"Lithuania","Stay","Monika Linkyte","11","127",0,0,22,1,0,2,"4","110",15,NA,NA,1,NA,1,"F",1,1,"English","Lithuanian",NA,NA,NA,NA,1,TRUE,1,1,"Northern",25,14,5,NA,NA,0.611111111111111
-2023,"Malta","Dance (Our Own Party)","The Busker",NA,NA,NA,NA,NA,0,0,1,"15","3",2,NA,NA,1,NA,0,"M",0,3,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",32,25,2,NA,NA,0.555555555555556
-2023,"Moldova","Soarele si Luna","Pasha Parfeni","18","96",0,0,18,1,0,1,"5","109",10,NA,NA,1,NA,1,"M",1,1,"Romanian",NA,NA,NA,NA,NA,0,FALSE,0,0,"Eastern",15,21,32,NA,NA,0.666666666666667
-2023,"Netherlands","Burning Daylight","Mia Nicolai & Dion Cooper",NA,NA,NA,NA,NA,0,0,1,"13","7",14,NA,NA,0,NA,0,"Mixed",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",27,9,5,NA,NA,0.5
-2023,"Norway","Queen of Kings","Alessandra","5","268",1,1,20,1,0,1,"6","102",1,NA,NA,1,NA,1,"F",0,1,"English","Italian","Latin",NA,NA,NA,1,FALSE,0,1,"Northern",3,5,263,NA,NA,0.833333333333333
-2023,"Poland","Solo","Blanka","19","93",0,0,4,1,0,2,"3","124",9,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",28,30,2,NA,NA,0.4375
-2023,"Portugal","Ai Coracao","Mimicat","23","59",0,0,2,1,0,1,"9","74",5,NA,NA,1,NA,1,"F",0,1,"Portuguese",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",16,13,14,NA,NA,0.4375
-2023,"Romania","D.G.T. (Off and On)","Theodor Andrei",NA,NA,NA,NA,NA,0,0,2,"15","0",3,NA,NA,1,NA,1,"M",0,1,"Romanian","English",NA,NA,NA,NA,1,TRUE,1,1,"Eastern",36,35,0,NA,NA,0.823529411764706
-2023,"San Marino","Like An Animal","Piqued Jacks",NA,NA,NA,NA,NA,0,0,2,"16","0",12,NA,NA,1,NA,0,"M",0,4,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Western",37,15,0,NA,NA,0.25
-2023,"Serbia","Samo Mi Se Spava","Luke Black","24","30",0,0,5,1,0,1,"10","37",3,NA,NA,1,NA,1,"M",0,1,"Serbian","English",NA,NA,NA,NA,1,TRUE,0,0,"Southern",13,7,17,NA,NA,0.785714285714286
-2023,"Slovenia","Carpe Diem","Joker Out","21","78",0,0,24,1,0,2,"5","103",10,NA,NA,0,NA,0,"M",0,5,"Slovene",NA,NA,NA,NA,NA,0,TRUE,1,1,"Central",10,6,34,NA,NA,0.333333333333333
-2023,"Spain","Eaea","Blanca Paloma","17","100",0,0,8,1,1,NA,NA,NA,NA,NA,NA,1,NA,1,"F",0,1,"Spanish",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",7,37,76,NA,NA,NA
-2023,"Sweden","Tattoo","Loreen","1","583",1,1,9,1,0,1,"2","135",11,NA,NA,1,NA,1,"F",1,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",2,3,423,2,"Artistic Award, Media Award",0.944444444444444
-2023,"Switzerland","Watergun","Remo Forrer","20","92",0,0,3,1,0,1,"7","97",8,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",19,20,23,NA,NA,0.388888888888889
-2023,"Ukraine","Heart Of Steel","TVORCHI","6","243",0,1,19,1,1,NA,NA,NA,NA,NA,NA,1,NA,0,"M",0,2,"English","Ukrainian",NA,NA,NA,NA,1,TRUE,0,0,"Eastern",24,27,0,NA,NA,1
-2023,"United Kingdom","I Wrote A Song","Mae Muller","25","24",0,0,26,1,1,NA,NA,NA,NA,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,1,"Western",11,4,154,NA,NA,NA
-2022,"Albania","Sekret","Ronela Hajati","NA","NA",0,0,NA,0,0,1,"12","58",1,NA,NA,1,NA,1,"F",0,1,"Albanian","English","Spanish",NA,NA,NA,1,TRUE,0,1,"Southern",14,23,88,NA,NA,0.588235294117647
-2022,"Armenia","Snap","Rosa Linn","20","61",0,0,8,1,0,1,"5","187",17,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",18,8,0,NA,NA,0.769230769230769
-2022,"Australia","Not The Same","Sheldon Riley","15","125",0,0,21,1,0,2,"2","243",8,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",17,3,16,NA,NA,0.833333333333333
-2022,"Austria","Halo","LUM!X feat. Pia Maria","NA","NA",0,0,NA,0,0,1,"15","42",13,NA,NA,0,NA,0,"Mixed",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Central",16,5,73,NA,NA,0.538461538461538
-2022,"Azerbaijan","Fade To Black","Nadir Rustamil","16","106",0,0,15,1,0,2,"10","96",4,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",26,22,0,NA,NA,0.923076923076923
-2022,"Belgium","Miss You","Jeremie Makiese","19","64",0,0,16,1,0,2,"8","151",16,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",24,17,2,NA,NA,0.411764705882353
-2022,"Bulgaria","Intention","Intelligent Music Project","NA","NA",0,0,NA,0,0,1,"16","29",7,NA,NA,0,NA,0,"Mixed",1,6,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",40,20,0,NA,NA,0.384615384615385
-2022,"Croatia","Guilty Pleasure","Mia Dimsic","NA","NA",0,0,NA,0,0,1,"11","75",11,NA,NA,1,NA,1,"F",0,1,"English","Croatian",NA,NA,NA,NA,1,TRUE,1,1,"Southern",33,13,4,NA,NA,0.466666666666667
-2022,"Cyprus","Ella","Andromache","NA","NA",0,0,NA,0,0,2,"12","63",9,NA,NA,0,NA,1,"F",0,1,"English","Greek",NA,NA,NA,NA,1,TRUE,1,0,"South-Eastern",15,25,59,NA,NA,0.625
-2022,"Czech Republic","Lights Off","We Are Domi","22","38",0,0,1,1,0,2,"4","227",18,NA,NA,1,NA,0,"Mixed",0,3,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",12,1,35,NA,NA,0.333333333333333
-2022,"Denmark","The Show","REDDI","NA","NA",0,0,NA,0,0,1,"13","55",12,NA,NA,1,NA,0,"F",0,4,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",35,18,0,NA,NA,0.705882352941177
-2022,"Estonia","Hope","Stefan","13","141",0,0,25,1,0,2,"5","209",12,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",19,11,54,NA,NA,0.411764705882353
-2022,"Finland","Jezebel","The Rasmus","21","38",0,0,4,1,0,2,"7","162",1,NA,NA,1,NA,0,"Mixed",0,4,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",22,2,37,NA,NA,0.529411764705882
-2022,"France","Fulenn","Alvan & Ahez","24","17",0,0,6,1,1,NA,"NA","NA",NA,NA,NA,1,NA,0,"Mixed",0,4,"Breton",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",10,35,175,NA,NA,NA
-2022,"Georgia","Lock Me In","Circus Mircus","NA","NA",0,0,NA,0,0,2,"18","22",5,NA,NA,0,NA,0,"M",1,5,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",39,39,0,NA,NA,0.538461538461538
-2022,"Germany","Rockstars","Malik Harris","25","6",0,0,13,1,1,NA,"NA","NA",NA,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",28,32,2,NA,NA,NA
-2022,"Greece","Die Together","Amanda Georgiadi Tenfjord","8","215",0,1,17,1,0,1,"3","211",15,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Southern",6,36,38,NA,NA,0.882352941176471
-2022,"Iceland","Med Haekkandi Sol","Systur","23","20",0,0,18,1,0,1,"10","103",14,NA,NA,1,NA,0,"F",0,3,"Icelandic",NA,NA,NA,NA,NA,0,TRUE,0,1,"Northern",27,15,0,NA,NA,0.588235294117647
-2022,"Ireland","That's Rich","Brooke","NA","NA",0,0,NA,0,0,2,"15","47",10,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",25,34,0,NA,NA,0.470588235294118
-2022,"Israel","I.M","Michael Ben David","NA","NA",0,0,NA,0,0,2,"13","61",2,NA,NA,1,NA,1,"M",0,1,"English","Hebrew",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",32,7,0,NA,NA,0.647058823529412
-2022,"Italy","Brividi","Mahmood & Blanco","6","268",0,1,9,1,1,NA,"NA","NA",NA,NA,NA,1,NA,0,"M",1,2,"Italian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",4,10,387,NA,NA,NA
-2022,"Latvia","Eat Your Salad","Citi Zeni","NA","NA",0,0,NA,0,0,1,"14","55",2,NA,NA,1,NA,0,"M",0,6,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",31,33,7,NA,NA,0.352941176470588
-2022,"Lithuania","Sentimentai","Monika Liu","14","128",0,0,14,1,0,1,"7","159",3,NA,NA,1,NA,1,"F",0,1,"Lithuanian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",21,31,11,NA,NA,0.588235294117647
-2022,"Malta","I Am What I Am","Emma Muscat","NA","NA",0,0,NA,0,0,2,"16","47",6,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",37,21,2,NA,NA,0.588235294117647
-2022,"Moldova","Trenuletul","Zdob si Zdub & Fratii Advahov","7","253",0,1,19,1,0,1,"8","154",9,NA,NA,0,NA,0,"M",1,6,"Romanian","English",NA,NA,NA,NA,1,FALSE,0,0,"Eastern",23,27,6,NA,NA,0.647058823529412
-2022,"Montenegro","Breathe","Vladana","NA","NA",0,0,NA,0,0,2,"17","33",15,NA,NA,0,NA,1,"F",0,1,"English","Italian",NA,NA,NA,NA,1,FALSE,0,1,"Southern",36,37,0,NA,NA,0.181818181818182
-2022,"Netherlands","Die Diepte","S10","11","171",0,0,11,1,0,1,"2","221",8,NA,NA,0,NA,1,"F",0,1,"Dutch",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",3,4,218,NA,NA,0.470588235294118
-2022,"North Macedonia","Circles","Andrea","NA","NA",0,0,NA,0,0,2,"11","76",11,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Southern",38,38,0,NA,NA,0.352941176470588
-2022,"Norway","Get That Wolf A Banana","Subwoolfer","10","182",0,1,7,1,0,1,"6","177",16,NA,NA,1,NA,0,"M",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",9,28,120,NA,NA,0.823529411764706
-2022,"Poland","River","Ochman","12","151",0,0,23,1,0,2,"6","198",14,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",11,14,144,NA,NA,0.4
-2022,"Portugal","Saudade, Saudade","MARO","9","207",0,1,3,1,0,1,"4","208",10,NA,NA,1,NA,1,"F",0,1,"English","Portuguese",NA,NA,NA,NA,1,TRUE,1,1,"Western",13,26,9,NA,NA,0.4
-2022,"Romania","Llamame","WRS","18","65",0,0,2,1,0,2,"9","118",13,NA,NA,1,NA,1,"M",0,1,"English","Spanish",NA,NA,NA,NA,1,FALSE,1,1,"Eastern",20,29,2,NA,NA,0.8125
-2022,"San Marino","Stripper","Achille Laura","NA","NA",0,0,NA,0,0,2,"14","50",7,NA,NA,1,NA,1,"M",0,1,"Italian","English",NA,NA,NA,NA,1,TRUE,0,0,"Western",30,30,0,NA,NA,0.272727272727273
-2022,"Serbia","In Corpore Sano","Konstrakta","5","312",1,1,24,1,0,2,"3","237",3,NA,NA,1,NA,1,"F",0,1,"Serbian","Latin",NA,NA,NA,NA,1,TRUE,0,0,"Southern",8,40,53,1,"Artistic Award",0.769230769230769
-2022,"Slovenia","Disko","LPS","NA","NA",0,0,NA,0,0,1,"17","15",5,NA,NA,1,NA,0,"Mixed",0,5,"Slovene",NA,NA,NA,NA,NA,0,TRUE,1,1,"Central",29,12,0,NA,NA,0.352941176470588
-2022,"Spain","SloMo","Chanel","3","459",1,1,10,1,1,NA,"NA","NA",NA,NA,NA,1,NA,1,"F",0,1,"Spanish","English",NA,NA,NA,NA,1,TRUE,1,1,"Western",1,16,294,NA,NA,NA
-2022,"Sweden","Cornelia Jacobs","Hold Me Closer","4","438",1,1,20,1,0,2,"1","396",17,NA,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",2,6,393,1,"Composer Award",0.941176470588235
-2022,"Switzerland","Marius Bear","Boys Do Cry","17","78",0,0,5,1,0,1,"9","118",4,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",34,19,1,NA,NA,0.352941176470588
-2022,"Ukraine","Kalush Orchestra","Stefania","1","631",1,1,12,1,0,1,"1","337",6,NA,NA,1,NA,0,"M",1,6,"Ukrainian",NA,NA,NA,NA,NA,0,TRUE,0,0,"Eastern",7,24,60,NA,NA,1
-2022,"United Kingdom","Spaceman","Sam Ryder","2","466",1,1,22,1,1,NA,"NA","NA",NA,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,1,"Western",5,9,204,1,"Media Award",NA
-2021,"Albania","Karma","Anxhela Peristeri","21","57",0,0,2,1,0,2,"10","112",11,NA,NA,1,NA,1,"F",0,1,"Albanian",NA,NA,NA,NA,NA,0,TRUE,0,1,"Southern",24,26,0,NA,NA,0.6
-2021,"Australia","Technicolour","Montaigne","NA","NA",0,0,NA,0,0,1,"14","28",5,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",22,19,4,NA,NA,1
-2021,"Austria","Amen","Vincent Bueno","NA","NA",0,0,NA,0,0,2,"12","66",5,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Central",34,30,0,NA,NA,0.583333333333333
-2021,"Azerbaijan","Mata Hari","Efendi","20","65",0,0,21,1,0,1,"8","138",14,NA,NA,0,NA,1,"F",0,1,"English","Azerbaijani",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",10,21,59,NA,NA,0.916666666666667
-2021,"Belgium","The Wrong Place","Hooverphonic","19","74",0,0,4,1,0,1,"9","117",11,NA,NA,0,NA,0,"Mixed",0,3,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",17,20,7,NA,NA,0.375
-2021,"Bulgaria","Growing Up Is Getting Old","VICTORIA","11","170",0,0,17,1,0,2,"3","250",13,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",15,6,7,NA,NA,0.333333333333333
-2021,"Croatia","Tick-Tock","Albina","NA","NA",0,0,NA,0,0,1,"11","110",10,NA,NA,1,NA,1,"F",0,1,"English","Croatian",NA,NA,NA,NA,1,TRUE,1,1,"Southern",20,24,30,NA,NA,0.5
-2021,"Cyprus","El Diablo","Elena Tsagrinou","16","94",0,0,1,1,0,1,"6","170",8,NA,NA,0,NA,1,"F",0,1,"English","Spanish",NA,NA,NA,NA,1,FALSE,1,0,"South-Eastern",5,4,238,NA,NA,0.6
-2021,"Czech Republic","omaga","Benny Cristo","NA","NA",0,0,NA,0,0,2,"15","23",3,NA,NA,0,NA,1,"M",0,1,"English","Czech",NA,NA,NA,NA,1,TRUE,1,1,"Central",29,23,0,NA,NA,0.375
-2021,"Denmark","Ove Os Pa Hinanden","Fyr Og Flamme","NA","NA",0,0,NA,0,0,2,"11","89",17,NA,NA,1,NA,0,"M",0,2,"Danish",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",32,28,32,NA,NA,0.75
-2021,"Estonia","The Lucky One","Uku Suviste","NA","NA",0,0,NA,0,0,2,"13","58",2,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",36,8,4,NA,NA,0.4375
-2021,"Finland","Dark Side","Blind Channel","6","301",0,1,16,1,0,2,"5","234",14,NA,NA,1,NA,0,"M",0,6,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",8,10,37,NA,NA,0.5
-2021,"France","Voila","Barbara Pravi","2","499",1,1,20,1,1,NA,"NA","NA",NA,NA,NA,1,NA,1,"F",0,1,"French",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",3,18,318,2,"Artistic Award, Media Award",NA
-2021,"Georgia","You","Tornike Kipiani","NA","NA",0,0,NA,0,0,2,"16","16",10,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",39,37,0,NA,NA,0.583333333333333
-2021,"Germany","I Don't Feel Hate","Jendrik","25","3",0,0,15,1,1,NA,"NA","NA",NA,NA,NA,0,NA,1,"M",0,1,"English","German",NA,NA,NA,NA,1,TRUE,1,1,"Central",30,17,0,NA,NA,NA
-2021,"Greece","Last Dance","Stefania","10","170",0,1,10,1,0,2,"6","184",4,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Southern",13,15,58,NA,NA,0.875
-2021,"Iceland","10 Years","Dadi og Gagnamagnid","4","378",1,1,12,1,0,2,"2","288",8,NA,NA,0,NA,0,"Mixed",0,6,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",11,1,50,NA,NA,0.5625
-2021,"Ireland","MAPS","Lesley Roy","NA","NA",0,0,NA,0,0,1,"16","20",7,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",25,31,10,NA,NA,0.5
-2021,"Israel","Set Me Free","Eden Alene","17","93",0,0,3,1,0,1,"5","192",12,NA,NA,1,NA,1,"F",0,1,"English","Hebrew",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",19,34,14,NA,NA,0.625
-2021,"Italy","Zitti E Buoni","Maneskin","1","524",1,1,24,1,1,NA,"NA","NA",NA,NA,NA,1,NA,0,"Mixed",0,4,"Italian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",1,11,81,NA,NA,NA
-2021,"Latvia","The Moon Is Rising","Samanta Tina","NA","NA",0,0,NA,0,0,2,"17","14",15,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",31,38,3,NA,NA,0.375
-2021,"Lithuania","Discoteque","The Roop","8","220",0,1,18,1,0,1,"4","203",1,NA,NA,1,NA,0,"M",0,3,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",9,7,301,NA,NA,0.5625
-2021,"Malta","Je Me Casse","Destiny","7","255",0,1,6,1,0,1,"1","325",16,NA,NA,0,NA,1,"F",0,1,"English","French",NA,NA,NA,NA,1,FALSE,1,0,"Western",6,25,363,NA,NA,0.5625
-2021,"Moldova","SUGAR","Natalia Gordienko","13","115",0,0,14,1,0,2,"7","179",7,NA,NA,0,NA,1,"F",1,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Eastern",23,22,17,NA,NA,0.625
-2021,"Netherlands","Birth Of A New Age","Jeangu Macrooy","23","11",0,0,23,1,1,NA,"NA","NA",NA,NA,NA,0,NA,1,"M",0,1,"English","Sranan Tongo",NA,NA,NA,NA,1,FALSE,1,1,"Western",33,32,0,NA,NA,0.4375
-2021,"North Macedonia","Here I Stand","Vasil","NA","NA",0,0,NA,0,0,1,"15","23",6,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Southern",38,27,0,NA,NA,0.375
-2021,"Norway","Fallen Angel","TIX","18","75",0,0,22,1,0,1,"10","115",9,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",18,5,19,NA,NA,0.8125
-2021,"Poland","The Ride","RAFAL","NA","NA",0,0,NA,0,0,2,"14","35",6,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",37,12,0,NA,NA,0.428571428571429
-2021,"Portugal","Love Is On My Side","The Black Mamba","12","153",0,0,7,1,0,2,"4","239",12,NA,NA,1,NA,0,"M",0,5,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",26,33,0,NA,NA,0.357142857142857
-2021,"Romania","Amnesia","ROXEN","NA","NA",0,0,NA,0,0,1,"12","85",13,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",14,14,39,NA,NA,0.866666666666667
-2021,"Russia","Russian Woman","Manizha","9","204",0,1,5,1,0,1,"3","225",3,NA,NA,1,NA,1,"F",0,1,"Russian","English",NA,NA,NA,NA,1,TRUE,0,0,"Eastern",12,36,23,NA,NA,0.933333333333333
-2021,"San Marino","Adrenalina","Senhit ft Flo Rida","22","50",0,0,26,1,0,2,"9","118",1,NA,NA,0,NA,0,"Mixed",1,2,"English","Italian",NA,NA,NA,NA,1,TRUE,0,0,"Western",7,2,237,NA,NA,0.2
-2021,"Serbia","Loco Loco","Hurricane","15","102",0,0,8,1,0,2,"8","124",9,NA,NA,0,NA,0,"F",1,3,"Serbian","Spanish",NA,NA,NA,NA,1,TRUE,0,0,"Southern",16,35,11,NA,NA,0.75
-2021,"Slovenia","Amen","Ana Soklic","NA","NA",0,0,NA,0,0,1,"13","44",2,NA,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",35,29,0,NA,NA,0.375
-2021,"Spain","Voy A Quedarme","Blas Canto","24","6",0,0,13,1,1,NA,"NA","NA",NA,NA,NA,1,NA,1,"M",0,1,"Spanish",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",27,13,1,NA,NA,NA
-2021,"Sweden","Voices","Tusse","14","109",0,0,25,1,0,1,"7","142",4,NA,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",21,16,105,NA,NA,0.9375
-2021,"Switzerland","Tout l'Univers","Gjon's Tears","3","432",1,1,11,1,0,2,"1","291",16,NA,NA,0,NA,1,"M",0,1,"French",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",2,3,358,1,"Composer Award",0.3125
-2021,"Ukraine","Shum","Go_A","5","364",1,1,19,1,0,1,"2","267",15,NA,NA,0,NA,0,"Mixed",0,4,"Ukrainian",NA,NA,NA,NA,NA,0,TRUE,0,0,"Eastern",4,39,64,NA,NA,1
-2021,"United Kingdom","Embers","James Newman","26","0",0,0,9,1,1,NA,"NA","NA",NA,NA,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,1,"Western",28,9,4,NA,NA,NA
+2025,"Albania","Zjerm","Shkodra Elektronike","8","218",0,1,26,1,0,1,"2","122",12,1.01642857142857,74.6666666666667,1,NA,0,"Mixed",0,2,"Albanian",NA,NA,NA,NA,NA,0,TRUE,0,1,"Southern",4,17,158,NA,NA,0.55
+2025,"Armenia","Survivor","Parg","20","72",0,0,18,1,0,2,"10","51",5,1.70666666666667,336.833333333333,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",30,30,0,NA,NA,0.8125
+2025,"Australia","Milkshake Man","Go-Jo",NA,NA,NA,NA,NA,0,0,2,"11","41",1,1.21466666666667,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",17,21,15,NA,NA,0.777777777777778
+2025,"Austria","Wasted Love","JJ","1","436",1,1,9,1,0,2,"5","104",6,1.00615384615385,3.94333333333333,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Central",1,11,382,NA,NA,0.5625
+2025,"Azerbaijan","Run with U","Mamagama",NA,NA,NA,NA,NA,0,0,1,"15","7",10,5.37666666666667,NA,0,NA,0,"M",0,3,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",32,18,0,NA,NA,0.8125
+2025,"Belgium","Strobe Lights","Red Sebastian",NA,NA,NA,NA,NA,0,0,1,"14","23",9,1.08133333333333,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",22,14,17,NA,NA,0.45
+2025,"Croatia","Poison Cake","Marko Bosnjak",NA,NA,NA,NA,NA,0,0,1,"12","28",14,6.24375,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Southern",34,34,0,NA,NA,0.5
+2025,"Cyprus","Shh","Theo Evan",NA,NA,NA,NA,NA,0,0,1,"11","44",15,1.31133333333333,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"South-Eastern",27,27,0,NA,NA,0.631578947368421
+2025,"Czech Republic","Kiss Kiss Goodbye","Adonxs",NA,NA,NA,NA,NA,0,0,2,"12","29",12,1.678,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",14,19,34,NA,NA,0.416666666666667
+2025,"Denmark","Hallucination","Sissal","23","47",0,0,22,1,0,2,"8","61",11,2.22933333333333,151.222222222222,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",15,3,31,NA,NA,0.6
+2025,"Estonia","Espresso Macchiato","Tommy Cash","3","356",1,1,3,1,0,1,"5","113",4,1.00928571428571,32.5,1,NA,1,"M",0,1,"Italian","English",NA,NA,NA,NA,1,FALSE,1,1,"Northern",18,24,85,NA,NA,0.5
+2025,"Finland","Ich komme","Erika Vikman","11","196",0,0,13,1,0,2,"3","115",16,1.00692307692308,17.7777777777778,1,NA,1,"F",0,1,"Finnish",NA,NA,NA,NA,NA,0,TRUE,1,0,"Northern",3,1,253,NA,NA,0.6
+2025,"France","Maman","Louane","7","230",0,1,24,1,1,NA,NA,NA,NA,NA,11.1444444444444,0,NA,1,"F",0,1,"French",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",7,6,137,2,"Artistic Award, Media Award",NA
+2025,"Georgia","Freedom","Mariam Shengelia",NA,NA,NA,NA,NA,0,0,2,"15","28",10,6.37,NA,0,NA,1,"F",0,1,"Georgian","English",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",37,37,0,NA,NA,0.5
+2025,"Germany","Baller","Abor & Tynna","15","151",0,0,16,1,1,NA,NA,NA,NA,NA,134.944444444444,1,NA,0,"Mixed",0,2,"German",NA,NA,NA,NA,NA,0,TRUE,1,1,"Central",8,13,44,NA,NA,NA
+2025,"Greece","Asteromata","Klavdia","6","231",0,1,17,1,0,2,"4","112",7,1.27066666666667,178.5,1,NA,1,"F",0,1,"Greek",NA,NA,NA,NA,NA,0,TRUE,1,1,"Southern",9,12,57,NA,NA,0.85
+2025,"Iceland","Roa","Vaeb","25","33",0,0,10,1,0,1,"6","97",1,2.3375,182.222222222222,1,NA,0,"M",0,2,"Icelandic",NA,NA,NA,NA,NA,0,TRUE,0,1,"Northern",26,5,0,NA,NA,0.55
+2025,"Ireland","Laika Party","Emmy",NA,NA,NA,NA,NA,0,0,2,"13","28",3,2.35266666666667,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",29,35,6,NA,NA,0.45
+2025,"Israel","New Day Will Rise","Yuval Raphael","2","357",1,1,4,1,0,2,"1","203",14,1.00692307692308,64.5555555555556,0,NA,1,"F",0,1,"English","French","Hebrew",NA,NA,NA,1,TRUE,0,0,"South-Eastern",21,31,58,NA,NA,0.65
+2025,"Italy","Volevo essere un duro","Lucio Corsi","5","256",1,1,14,1,1,NA,NA,NA,NA,NA,120.444444444444,1,NA,1,"M",0,1,"Italian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",20,26,8,NA,NA,NA
+2025,"Latvia","Bur man laimi","Tautumeitas","13","158",0,0,11,1,0,2,"2","130",4,1.732,265.166666666667,1,NA,0,"F",0,6,"Latvian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",23,36,2,NA,NA,0.35
+2025,"Lithuania","Tavo akys","Katarsis","16","96",0,0,5,1,0,2,"6","103",8,1.27466666666667,320.166666666667,1,NA,0,"Mixed",0,4,"Lithuanian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",16,28,1,NA,NA,0.65
+2025,"Luxembourg","La poupee monte le son","Laura Thorn","22","47",0,0,2,1,0,2,"7","62",13,1.23866666666667,212.888888888889,1,NA,1,"F",0,1,"French",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",24,16,39,NA,NA,1
+2025,"Malta","Serving","Miriana Conte","17","91",0,0,20,1,0,2,"9","53",9,1.172,93.1666666666667,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",5,22,164,NA,NA,0.5
+2025,"Montenegro","Dobrodosli","Nina Zizic",NA,NA,NA,NA,NA,0,0,2,"16","12",2,8.6,NA,1,NA,1,"F",1,1,"Montenegrin",NA,NA,NA,NA,NA,0,TRUE,0,1,"Southern",33,33,0,NA,NA,0.166666666666667
+2025,"Netherlands","C'est la vie","Claude","12","175",0,0,12,1,0,1,"3","121",13,1.01285714285714,40.8888888888889,0,NA,1,"M",0,1,"French","English",NA,NA,NA,NA,1,FALSE,1,1,"Western",10,4,278,NA,NA,0.5
+2025,"Norway","Lighter","Kyle Alessandro","18","89",0,0,1,1,0,1,"8","82",8,1.198,300.722222222222,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",6,32,71,NA,NA,0.85
+2025,"Poland","Gaja","Justyna Steczkowska","14","156",0,0,15,1,0,1,"7","85",2,1.138,277.111111111111,1,NA,1,"F",1,1,"Polish","English",NA,NA,NA,NA,1,TRUE,1,1,"Eastern",11,15,8,NA,NA,0.444444444444444
+2025,"Portugal","Deslocado","Napa","21","50",0,0,21,1,0,1,"9","56",7,6.4375,353.5,1,NA,0,"M",0,5,"Portuguese",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",28,10,0,NA,NA,0.5
+2025,"San Marino","Tutta l'Italia","Gabry Ponte","26","27",0,0,25,1,0,1,"10","46",11,1.44866666666667,265.722222222222,1,NA,1,"M",0,1,"Italian",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",25,23,36,NA,NA,0.214285714285714
+2025,"Serbia","Mila","Princ",NA,NA,NA,NA,NA,0,0,2,"14","28",15,1.97866666666667,NA,1,NA,1,"M",0,1,"Serbian",NA,NA,NA,NA,NA,0,TRUE,0,0,"Southern",36,25,0,NA,NA,0.8125
+2025,"Slovenia","How Much Time Do We Have Left","Klemen",NA,NA,NA,NA,NA,0,0,1,"13","23",3,1.76375,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",35,20,1,NA,NA,0.4
+2025,"Spain","Esa diva","Melody","24","37",0,0,6,1,1,NA,NA,NA,NA,NA,176.055555555556,1,NA,1,"F",0,1,"Spanish",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",13,8,136,NA,NA,NA
+2025,"Sweden","Bara bada bastu","KAJ","4","321",1,1,23,1,0,1,"4","118",6,1.00461538461538,1.62777777777778,1,NA,0,"M",0,3,"Swedish",NA,NA,NA,NA,NA,0,TRUE,1,0,"Northern",2,2,421,NA,NA,0.95
+2025,"Switzerland","Voyage","Zoe Me","10","214",0,1,19,1,1,NA,NA,NA,NA,NA,67.6111111111111,0,NA,1,"F",0,1,"French",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",12,7,44,1,"Composer Award",0.45
+2025,"Ukraine","Bird of Pray","Ziferblat","9","218",0,1,7,1,0,1,"1","137",5,1.03466666666667,188.166666666667,1,NA,0,"M",0,3,"Ukrainian","English",NA,NA,NA,NA,1,TRUE,0,0,"Eastern",19,29,1,NA,NA,1
+2025,"United Kingdom","What the Hell Just Happened?","Remember Monday","19","88",0,0,8,1,1,NA,NA,NA,NA,NA,173.166666666667,0,NA,0,"F",0,3,"English",NA,NA,NA,NA,NA,0,TRUE,0,1,"Western",31,9,7,NA,NA,NA
+2024,"Albania","Titan","Besa",NA,NA,NA,NA,NA,0,0,2,"15","14",2,4.5225,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Southern",34,21,0,NA,NA,0.578947368421053
+2024,"Armenia","Jako","Ladaniva","8","183",NA,1,19,1,0,2,"3","137",8,1.02928571428571,281.133333333333,0,NA,0,"Mixed",0,2,"Armenian",NA,NA,NA,NA,NA,0,TRUE,0,0,"South-Eastern",20,34,2,NA,NA,0.8
+2024,"Australia","One Milkali (One Blood)","Electric Fields",NA,NA,NA,NA,NA,0,0,1,"11","41",13,1.883125,NA,0,NA,0,"M",0,2,"English","Yankunytjatjara",NA,NA,NA,NA,1,TRUE,0,0,"Western",32,3,5,NA,NA,0.875
+2024,"Austria","We Will Rave","Kaleen","24","24",NA,NA,26,1,0,2,"9","46",6,1.294375,183.133333333333,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Central",9,27,129,NA,NA,0.533333333333333
+2024,"Azerbaijan","Ozunle apar","Fahree ft. Ilkin Dovlatov",NA,NA,NA,NA,NA,0,0,1,"14","11",12,5.840625,NA,0,NA,0,"M",0,2,"English","Azerbaijani",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",29,22,3,NA,NA,0.866666666666667
+2024,"Belgium","Before the Party's Over","Mustii",NA,NA,NA,NA,NA,0,0,2,"13","18",12,1.346875,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",5,9,223,NA,NA,0.473684210526316
+2024,"Croatia","Rim Tim Tagi Dim","Baby Lasagna","2","547",1,1,23,1,0,1,"1","177",7,1.00363636363636,1.59333333333333,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Southern",3,12,356,1,"Media Award",0.470588235294118
+2024,"Cyprus","Liar","Silia Lapsis","15","78",NA,NA,20,1,0,1,"6","67",1,1.121875,311.142857142857,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"South-Eastern",19,35,4,NA,NA,0.611111111111111
+2024,"Czech Republic","Pedestal","Aiko",NA,NA,NA,NA,NA,0,0,2,"11","38",5,3.9925,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",25,29,0,NA,NA,0.454545454545455
+2024,"Denmark","Sand","Saba",NA,NA,NA,NA,NA,0,0,2,"12","36",7,3.156875,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",24,31,12,NA,NA,0.631578947368421
+2024,"Estonia","(Nendest) narkootikumidest ei tea me (kull) midagi","5miinust and Puuluup","20","37",NA,NA,9,1,0,2,"6","79",13,1.25875,324.2,1,NA,0,"M",0,6,"Estonian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",21,28,5,NA,NA,0.473684210526316
+2024,"Finland","No Rules!","Windows95man","19","38",NA,NA,17,1,0,1,"7","59",10,1.024375,68.9333333333333,1,NA,0,"M",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",28,14,0,NA,NA,0.578947368421053
+2024,"France","Mon amour","Slimane","4","445",1,1,25,1,1,NA,NA,NA,NA,NA,15.6,0,NA,1,"M",0,1,"French",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",11,1,188,NA,NA,NA
+2024,"Georgia","Firefighter","Nutsa Buzaladze","21","34",NA,NA,24,1,0,2,"8","54",11,1.074375,329.133333333333,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",18,26,1,NA,NA,0.466666666666667
+2024,"Germany","Always on the Run","Isaak","12","117",NA,NA,3,1,1,NA,NA,NA,NA,NA,367.466666666667,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",31,2,0,NA,NA,NA
+2024,"Greece","Zari","Marina Satti","11","126",NA,NA,12,1,0,2,"5","86",3,1.055625,206.133333333333,0,NA,1,"F",0,1,"Greek",NA,NA,NA,NA,NA,0,TRUE,1,1,"Southern",4,37,91,NA,NA,0.842105263157895
+2024,"Iceland","Scared of Heights","Hera Bjork",NA,NA,NA,NA,NA,0,0,1,"15","3",8,11.09375,NA,1,NA,1,"F",1,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",36,25,0,NA,NA,0.578947368421053
+2024,"Ireland","Doomsday Blue","Bambie Thug","6","278",NA,1,10,1,0,1,"3","124",4,1.020625,32,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",22,30,0,NA,NA,0.421052631578947
+2024,"Israel","Hurricane","Eden Golan","5","375",1,1,6,1,0,2,"1","194",14,1.053125,5.22333333333333,1,NA,1,"F",0,1,"English","Hebrew",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",17,10,53,NA,NA,0.631578947368421
+2024,"Italy","La noia","Angelina Mango","7","268",NA,1,15,1,1,NA,NA,NA,NA,NA,78.4,1,NA,1,"F",0,1,"Italian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",1,13,338,NA,NA,NA
+2024,"Latvia","Hollow","Dons","16","64",NA,NA,11,1,0,2,"7","72",9,6.228125,423.133333333333,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",35,17,0,NA,NA,0.315789473684211
+2024,"Lithuania","Luktelk","Silvester Belt","14","90",NA,NA,7,1,0,1,"4","119",3,1.01769230769231,299.133333333333,1,NA,1,"M",0,1,"Lithuanian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",7,8,108,NA,NA,0.631578947368421
+2024,"Luxembourg","Fighter","Tali","13","103",NA,NA,4,1,0,1,"5","117",15,1.059375,429.133333333333,1,NA,1,"F",0,1,"French","English",NA,NA,NA,NA,1,TRUE,1,1,"Western",23,24,12,NA,NA,NA
+2024,"Malta","Loop","Sarah Bonnici",NA,NA,NA,NA,NA,0,0,2,"16","13",1,3.1375,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",30,32,0,NA,NA,0.526315789473684
+2024,"Moldova","In the Middle","Natalia Barbu",NA,NA,NA,NA,NA,0,0,1,"13","20",11,3.39625,NA,1,NA,1,"F",1,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Eastern",37,33,0,NA,NA,0.684210526315789
+2024,"Netherlands","Europapa","Joost Klein",NA,NA,NA,NA,5,1,0,2,"2","182",16,1.00545454545455,NA,0,NA,1,"M",0,1,"Dutch",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",6,5,96,NA,NA,0.473684210526316
+2024,"Norway","Ulveham","Gate","25","16",NA,NA,14,1,0,2,"10","43",15,1.106875,308.133333333333,1,NA,0,"Mixed",0,5,"Norwegian",NA,NA,NA,NA,NA,0,TRUE,0,1,"Northern",10,15,43,NA,NA,0.842105263157895
+2024,"Poland","The Tower","Luna",NA,NA,NA,NA,NA,0,0,1,"12","35",6,1.171875,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",26,19,1,NA,NA,0.470588235294118
+2024,"Portugal","Grito","Iolanda","10","152",NA,1,18,1,0,1,"8","58",14,1.2375,405.8,1,NA,1,"F",0,1,"Portuguese",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",27,36,0,NA,NA,0.470588235294118
+2024,"San Marino","0.46597222222222223","Megara",NA,NA,NA,NA,NA,0,0,2,"14","16",10,3.269375,NA,1,NA,0,"Mixed",0,4,"Spanish","English",NA,NA,NA,NA,1,FALSE,0,0,"Western",33,16,0,NA,NA,0.230769230769231
+2024,"Serbia","Ramonda","Teya Dora","17","54",NA,NA,16,1,0,1,"10","47",2,1.928125,439.133333333333,1,NA,1,"F",0,1,"Serbian",NA,NA,NA,NA,NA,0,TRUE,0,0,"Southern",13,23,7,NA,NA,0.8
+2024,"Slovenia","Veronika","Raiven","23","27",NA,NA,22,1,0,1,"9","51",9,2.60625,427.466666666667,0,NA,1,"F",0,1,"Slovene",NA,NA,NA,NA,NA,0,TRUE,1,1,"Central",15,18,10,NA,NA,0.368421052631579
+2024,"Spain","Zorra","Nebulossa","22","30",NA,NA,8,1,1,NA,NA,NA,NA,NA,205.2,1,NA,0,"Mixed",0,2,"Spanish",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",14,11,103,NA,NA,NA
+2024,"Sweden","Unforgettable","Marcus & Martinus","9","174",NA,1,1,1,1,NA,NA,NA,NA,NA,282.866666666667,1,NA,0,"M",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",12,20,59,NA,NA,0.947368421052632
+2024,"Switzerland","The Code","Nemo","1","591",1,1,21,1,0,2,"4","132",4,1.00583333333333,5.57666666666667,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",2,6,290,2,"Artistic Award, Composer Award",0.421052631578947
+2024,"Ukraine","Teresa & Maria","Alyona Alyona & Jerry Heil","3","453",1,1,2,1,0,1,"2","173",5,1.00416666666667,56.3333333333333,1,NA,0,"F",0,2,"Ukrainian","English",NA,NA,NA,NA,1,TRUE,0,0,"Eastern",8,4,150,NA,NA,1
+2024,"United Kingdom","Dizzy","Olly Alexander","18","46",NA,NA,13,1,1,NA,NA,NA,NA,NA,227.466666666667,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,1,"Western",16,7,89,NA,NA,NA
+2023,"Albania","Duje","Albina & Familja Kelmendi","22","76",0,0,10,1,0,2,"9","83",14,1.81785714285714,544.5625,1,NA,0,"Mixed",0,6,"Albanian",NA,NA,NA,NA,NA,0,TRUE,0,1,"Southern",29,29,0,NA,NA,0.555555555555556
+2023,"Armenia","Future Lover","Brunette","14","122",0,0,17,1,0,2,"6","99",2,1.01923076923077,236.1875,0,NA,1,"F",0,1,"English","Armenian",NA,NA,NA,NA,1,FALSE,0,0,"South-Eastern",9,23,7,NA,NA,0.785714285714286
+2023,"Australia","Promise","Voyager","9","151",0,1,15,1,0,2,"1","149",16,1.01615384615385,178.625,0,NA,0,"Mixed",0,5,"English",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",17,12,3,NA,NA,0.857142857142857
+2023,"Austria","Who The Hell Is Edgar?","Teya & Salena","15","120",0,0,1,1,0,2,"2","137",13,1.00666666666667,190.8125,0,NA,0,"F",0,2,"English","Italian",NA,NA,NA,NA,1,FALSE,1,0,"Central",4,8,228,NA,NA,0.5
+2023,"Azerbaijan","Tell Me More","TuralTuranX",NA,NA,NA,NA,NA,0,0,1,"14","4",12,5.45357142857143,NA,0,NA,0,"M",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",35,33,4,NA,NA,0.928571428571429
+2023,"Belgium","Because Of You","Gustaph","7","182",0,1,16,1,0,2,"8","90",5,1.03214285714286,83.4375,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",20,10,21,NA,NA,0.444444444444444
+2023,"Croatia","Mama SC!","Let 3","13","123",0,0,25,1,0,1,"8","76",7,1.4,128.8125,1,NA,0,"M",0,6,"Croatian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Southern",26,34,1,NA,NA,0.4375
+2023,"Cyprus","Break A Broken Heart","Andrew Lambrou","12","126",0,0,7,1,0,2,"7","94",6,1.02357142857143,210.5625,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"South-Eastern",18,31,14,NA,NA,0.588235294117647
+2023,"Czech Republic","My Sister's Crown","Vesna","10","129",0,1,14,1,0,1,"4","110",13,1.02642857142857,297.0625,1,NA,0,"F",0,6,"English","Ukrainian","Czech","Bulgarian",NA,NA,1,FALSE,1,1,"Central",8,26,91,NA,NA,0.4
+2023,"Denmark","Breaking My Heart","Reiley",NA,NA,NA,NA,NA,0,0,2,"14","6",1,5.80214285714286,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",31,18,0,NA,NA,0.666666666666667
+2023,"Estonia","Bridges","Alika","8","168",0,1,12,1,0,2,"10","74",4,1.68428571428571,288.3125,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",14,22,6,NA,NA,0.444444444444444
+2023,"Finland","Cha Cha Cha","Kaarija","2","526",1,1,13,1,0,1,"1","177",15,1.00555555555556,3.341875,1,NA,1,"M",0,1,"Finnish",NA,NA,NA,NA,NA,0,TRUE,1,0,"Northern",1,2,394,NA,NA,0.555555555555556
+2023,"France","Evidemment","La Zarra","16","104",0,0,6,1,1,NA,NA,NA,NA,NA,71.8125,0,NA,1,"F",0,1,"French",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",5,1,302,NA,NA,NA
+2023,"Georgia","Echo","Iru",NA,NA,NA,NA,NA,0,0,2,"12","33",11,1.30357142857143,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",23,36,3,NA,NA,0.5
+2023,"Germany","Blood & Glitter","Lord of the Lost","26","18",0,0,21,1,1,NA,NA,NA,NA,NA,260.1875,1,NA,0,"M",0,6,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",22,24,2,NA,NA,NA
+2023,"Greece","What They Say","Victor Vernicos",NA,NA,NA,NA,NA,0,0,2,"13","14",8,4.49642857142857,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Southern",34,32,1,NA,NA,0.888888888888889
+2023,"Iceland","Power","Dilja",NA,NA,NA,NA,NA,0,0,2,"11","44",7,2.94071428571429,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",30,28,0,NA,NA,0.611111111111111
+2023,"Ireland","We Are One","Wild Youth",NA,NA,NA,NA,NA,0,0,1,"12","10",6,5.66642857142857,NA,1,NA,0,"M",0,4,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",33,16,0,NA,NA,0.444444444444444
+2023,"Israel","Unicorn","Noa Kirel","3","362",1,1,23,1,0,1,"3","127",9,1.00666666666667,13.75,0,NA,1,"F",0,1,"English","Hebrew",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",6,17,83,NA,NA,0.611111111111111
+2023,"Italy","Due Vite","Marco Mengoni","4","350",1,1,11,1,1,NA,NA,NA,NA,NA,23.5,1,NA,1,"M",1,1,"Italian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",12,11,226,1,"Composer Award",NA
+2023,"Latvia","Aija","Sudden Lights",NA,NA,NA,NA,NA,0,0,1,"11","34",4,3.92142857142857,NA,1,NA,0,"M",0,4,"English","Latvian",NA,NA,NA,NA,1,TRUE,1,1,"Northern",21,19,0,NA,NA,0.333333333333333
+2023,"Lithuania","Stay","Monika Linkyte","11","127",0,0,22,1,0,2,"4","110",15,1.12928571428571,381.75,1,NA,1,"F",1,1,"English","Lithuanian",NA,NA,NA,NA,1,TRUE,1,1,"Northern",25,14,5,NA,NA,0.611111111111111
+2023,"Malta","Dance (Our Own Party)","The Busker",NA,NA,NA,NA,NA,0,0,1,"15","3",2,2.50357142857143,NA,1,NA,0,"M",0,3,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",32,25,2,NA,NA,0.555555555555556
+2023,"Moldova","Soarele si Luna","Pasha Parfeni","18","96",0,0,18,1,0,1,"5","109",10,1.07615384615385,317.375,1,NA,1,"M",1,1,"Romanian",NA,NA,NA,NA,NA,0,FALSE,0,0,"Eastern",15,21,32,NA,NA,0.666666666666667
+2023,"Netherlands","Burning Daylight","Mia Nicolai & Dion Cooper",NA,NA,NA,NA,NA,0,0,1,"13","7",14,2.35071428571429,NA,0,NA,0,"Mixed",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",27,9,5,NA,NA,0.5
+2023,"Norway","Queen of Kings","Alessandra","5","268",1,1,20,1,0,1,"6","102",1,1.00666666666667,33.375,1,NA,1,"F",0,1,"English","Italian","Latin",NA,NA,NA,1,FALSE,0,1,"Northern",3,5,263,NA,NA,0.833333333333333
+2023,"Poland","Solo","Blanka","19","93",0,0,4,1,0,2,"3","124",9,1.10714285714286,122.1875,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",28,30,2,NA,NA,0.4375
+2023,"Portugal","Ai Coracao","Mimicat","23","59",0,0,2,1,0,1,"9","74",5,1.22142857142857,497.466666666667,1,NA,1,"F",0,1,"Portuguese",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",16,13,14,NA,NA,0.4375
+2023,"Romania","D.G.T. (Off and On)","Theodor Andrei",NA,NA,NA,NA,NA,0,0,2,"15","0",3,24.9285714285714,NA,1,NA,1,"M",0,1,"Romanian","English",NA,NA,NA,NA,1,TRUE,1,1,"Eastern",36,35,0,NA,NA,0.823529411764706
+2023,"San Marino","Like An Animal","Piqued Jacks",NA,NA,NA,NA,NA,0,0,2,"16","0",12,18.6428571428571,NA,1,NA,0,"M",0,4,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Western",37,15,0,NA,NA,0.25
+2023,"Serbia","Samo Mi Se Spava","Luke Black","24","30",0,0,5,1,0,1,"10","37",3,1.37214285714286,491.4375,1,NA,1,"M",0,1,"Serbian","English",NA,NA,NA,NA,1,TRUE,0,0,"Southern",13,7,17,NA,NA,0.785714285714286
+2023,"Slovenia","Carpe Diem","Joker Out","21","78",0,0,24,1,0,2,"5","103",10,1.02928571428571,382.0625,0,NA,0,"M",0,5,"Slovene",NA,NA,NA,NA,NA,0,TRUE,1,1,"Central",10,6,34,NA,NA,0.333333333333333
+2023,"Spain","Eaea","Blanca Paloma","17","100",0,0,8,1,1,NA,NA,NA,NA,NA,109.375,1,NA,1,"F",0,1,"Spanish",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",7,37,76,NA,NA,NA
+2023,"Sweden","Tattoo","Loreen","1","583",1,1,9,1,0,1,"2","135",11,1.00555555555556,1.603125,1,NA,1,"F",1,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",2,3,423,2,"Artistic Award, Media Award",0.944444444444444
+2023,"Switzerland","Watergun","Remo Forrer","20","92",0,0,3,1,0,1,"7","97",8,1.29357142857143,193.6875,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",19,20,23,NA,NA,0.388888888888889
+2023,"Ukraine","Heart Of Steel","TVORCHI","6","243",0,1,19,1,1,NA,NA,NA,NA,NA,21.5625,1,NA,0,"M",0,2,"English","Ukrainian",NA,NA,NA,NA,1,TRUE,0,0,"Eastern",24,27,0,NA,NA,1
+2023,"United Kingdom","I Wrote A Song","Mae Muller","25","24",0,0,26,1,1,NA,NA,NA,NA,NA,104.0625,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,1,"Western",11,4,154,NA,NA,NA
+2022,"Albania","Sekret","Ronela Hajati","NA","NA",0,0,NA,0,0,1,"12","58",1,1.44461538461538,NA,1,NA,1,"F",0,1,"Albanian","English","Spanish",NA,NA,NA,1,TRUE,0,1,"Southern",14,23,88,NA,NA,0.588235294117647
+2022,"Armenia","Snap","Rosa Linn","20","61",0,0,8,1,0,1,"5","187",17,1.06076923076923,340.235294117647,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",18,8,0,NA,NA,0.769230769230769
+2022,"Australia","Not The Same","Sheldon Riley","15","125",0,0,21,1,0,2,"2","243",8,1.03785714285714,239.944444444444,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",17,3,16,NA,NA,0.833333333333333
+2022,"Austria","Halo","LUM!X feat. Pia Maria","NA","NA",0,0,NA,0,0,1,"15","42",13,1.69461538461538,NA,0,NA,0,"Mixed",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Central",16,5,73,NA,NA,0.538461538461538
+2022,"Azerbaijan","Fade To Black","Nadir Rustamil","16","106",0,0,15,1,0,2,"10","96",4,1.40571428571429,386.117647058824,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",26,22,0,NA,NA,0.923076923076923
+2022,"Belgium","Miss You","Jeremie Makiese","19","64",0,0,16,1,0,2,"8","151",16,1.66857142857143,444.166666666667,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",24,17,2,NA,NA,0.411764705882353
+2022,"Bulgaria","Intention","Intelligent Music Project","NA","NA",0,0,NA,0,0,1,"16","29",7,7.48461538461538,NA,0,NA,0,"Mixed",1,6,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",40,20,0,NA,NA,0.384615384615385
+2022,"Croatia","Guilty Pleasure","Mia Dimsic","NA","NA",0,0,NA,0,0,1,"11","75",11,3.17692307692308,NA,1,NA,1,"F",0,1,"English","Croatian",NA,NA,NA,NA,1,TRUE,1,1,"Southern",33,13,4,NA,NA,0.466666666666667
+2022,"Cyprus","Ella","Andromache","NA","NA",0,0,NA,0,0,2,"12","63",9,3.47692307692308,NA,0,NA,1,"F",0,1,"English","Greek",NA,NA,NA,NA,1,TRUE,1,0,"South-Eastern",15,25,59,NA,NA,0.625
+2022,"Czech Republic","Lights Off","We Are Domi","22","38",0,0,1,1,0,2,"4","227",18,1.06571428571429,325.833333333333,1,NA,0,"Mixed",0,3,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",12,1,35,NA,NA,0.333333333333333
+2022,"Denmark","The Show","REDDI","NA","NA",0,0,NA,0,0,1,"13","55",12,3.20307692307692,NA,1,NA,0,"F",0,4,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",35,18,0,NA,NA,0.705882352941177
+2022,"Estonia","Hope","Stefan","13","141",0,0,25,1,0,2,"5","209",12,1.07071428571429,220.823529411765,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",19,11,54,NA,NA,0.411764705882353
+2022,"Finland","Jezebel","The Rasmus","21","38",0,0,4,1,0,2,"7","162",1,1.29285714285714,223.888888888889,1,NA,0,"Mixed",0,4,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",22,2,37,NA,NA,0.529411764705882
+2022,"France","Fulenn","Alvan & Ahez","24","17",0,0,6,1,1,NA,"NA","NA",NA,NA,363.333333333333,1,NA,0,"Mixed",0,4,"Breton",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",10,35,175,NA,NA,NA
+2022,"Georgia","Lock Me In","Circus Mircus","NA","NA",0,0,NA,0,0,2,"18","22",5,8.71071428571429,NA,0,NA,0,"M",1,5,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",39,39,0,NA,NA,0.538461538461538
+2022,"Germany","Rockstars","Malik Harris","25","6",0,0,13,1,1,NA,"NA","NA",NA,NA,334.166666666667,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",28,32,2,NA,NA,NA
+2022,"Greece","Die Together","Amanda Georgiadi Tenfjord","8","215",0,1,17,1,0,1,"3","211",15,1.00909090909091,102.333333333333,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Southern",6,36,38,NA,NA,0.882352941176471
+2022,"Iceland","Med Haekkandi Sol","Systur","23","20",0,0,18,1,0,1,"10","103",14,2.77769230769231,418.470588235294,1,NA,0,"F",0,3,"Icelandic",NA,NA,NA,NA,NA,0,TRUE,0,1,"Northern",27,15,0,NA,NA,0.588235294117647
+2022,"Ireland","That's Rich","Brooke","NA","NA",0,0,NA,0,0,2,"15","47",10,2.87285714285714,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",25,34,0,NA,NA,0.470588235294118
+2022,"Israel","I.M","Michael Ben David","NA","NA",0,0,NA,0,0,2,"13","61",2,3.20714285714286,NA,1,NA,1,"M",0,1,"English","Hebrew",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",32,7,0,NA,NA,0.647058823529412
+2022,"Italy","Brividi","Mahmood & Blanco","6","268",0,1,9,1,1,NA,"NA","NA",NA,NA,34.4627777777778,1,NA,0,"M",1,2,"Italian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",4,10,387,NA,NA,NA
+2022,"Latvia","Eat Your Salad","Citi Zeni","NA","NA",0,0,NA,0,0,1,"14","55",2,1.88307692307692,NA,1,NA,0,"M",0,6,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",31,33,7,NA,NA,0.352941176470588
+2022,"Lithuania","Sentimentai","Monika Liu","14","128",0,0,14,1,0,1,"7","159",3,2.06923076923077,474.352941176471,1,NA,1,"F",0,1,"Lithuanian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",21,31,11,NA,NA,0.588235294117647
+2022,"Malta","I Am What I Am","Emma Muscat","NA","NA",0,0,NA,0,0,2,"16","47",6,1.70857142857143,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",37,21,2,NA,NA,0.588235294117647
+2022,"Moldova","Trenuletul","Zdob si Zdub & Fratii Advahov","7","253",0,1,19,1,0,1,"8","154",9,1.09461538461538,100.5,0,NA,0,"M",1,6,"Romanian","English",NA,NA,NA,NA,1,FALSE,0,0,"Eastern",23,27,6,NA,NA,0.647058823529412
+2022,"Montenegro","Breathe","Vladana","NA","NA",0,0,NA,0,0,2,"17","33",15,7.70714285714286,NA,0,NA,1,"F",0,1,"English","Italian",NA,NA,NA,NA,1,FALSE,0,1,"Southern",36,37,0,NA,NA,0.181818181818182
+2022,"Netherlands","Die Diepte","S10","11","171",0,0,11,1,0,1,"2","221",8,1.01416666666667,127.888888888889,0,NA,1,"F",0,1,"Dutch",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",3,4,218,NA,NA,0.470588235294118
+2022,"North Macedonia","Circles","Andrea","NA","NA",0,0,NA,0,0,2,"11","76",11,8.75714285714286,NA,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Southern",38,38,0,NA,NA,0.352941176470588
+2022,"Norway","Get That Wolf A Banana","Subwoolfer","10","182",0,1,7,1,0,1,"6","177",16,1.01166666666667,77.1111111111111,1,NA,0,"M",0,2,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",9,28,120,NA,NA,0.823529411764706
+2022,"Poland","River","Ochman","12","151",0,0,23,1,0,2,"6","198",14,1.00916666666667,95.1111111111111,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",11,14,144,NA,NA,0.4
+2022,"Portugal","Saudade, Saudade","MARO","9","207",0,1,3,1,0,1,"4","208",10,1.03923076923077,335.277777777778,1,NA,1,"F",0,1,"English","Portuguese",NA,NA,NA,NA,1,TRUE,1,1,"Western",13,26,9,NA,NA,0.4
+2022,"Romania","Llamame","WRS","18","65",0,0,2,1,0,2,"9","118",13,2.79928571428571,425.833333333333,1,NA,1,"M",0,1,"English","Spanish",NA,NA,NA,NA,1,FALSE,1,1,"Eastern",20,29,2,NA,NA,0.8125
+2022,"San Marino","Stripper","Achille Laura","NA","NA",0,0,NA,0,0,2,"14","50",7,1.69857142857143,NA,1,NA,1,"M",0,1,"Italian","English",NA,NA,NA,NA,1,TRUE,0,0,"Western",30,30,0,NA,NA,0.272727272727273
+2022,"Serbia","In Corpore Sano","Konstrakta","5","312",1,1,24,1,0,2,"3","237",3,1.20142857142857,99.2777777777778,1,NA,1,"F",0,1,"Serbian","Latin",NA,NA,NA,NA,1,TRUE,0,0,"Southern",8,40,53,1,"Artistic Award",0.769230769230769
+2022,"Slovenia","Disko","LPS","NA","NA",0,0,NA,0,0,1,"17","15",5,14.8461538461538,NA,1,NA,0,"Mixed",0,5,"Slovene",NA,NA,NA,NA,NA,0,TRUE,1,1,"Central",29,12,0,NA,NA,0.352941176470588
+2022,"Spain","SloMo","Chanel","3","459",1,1,10,1,1,NA,"NA","NA",NA,NA,13.3888888888889,1,NA,1,"F",0,1,"Spanish","English",NA,NA,NA,NA,1,TRUE,1,1,"Western",1,16,294,NA,NA,NA
+2022,"Sweden","Cornelia Jacobs","Hold Me Closer","4","438",1,1,20,1,0,2,"1","396",17,1.00272727272727,6.07666666666667,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",2,6,393,1,"Composer Award",0.941176470588235
+2022,"Switzerland","Marius Bear","Boys Do Cry","17","78",0,0,5,1,0,1,"9","118",4,2.90384615384615,439.352941176471,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",34,19,1,NA,NA,0.352941176470588
+2022,"Ukraine","Kalush Orchestra","Stefania","1","631",1,1,12,1,0,1,"1","337",6,1.007,1.33666666666667,1,NA,0,"M",1,6,"Ukrainian",NA,NA,NA,NA,NA,0,TRUE,0,0,"Eastern",7,24,60,NA,NA,1
+2022,"United Kingdom","Spaceman","Sam Ryder","2","466",1,1,22,1,1,NA,"NA","NA",NA,NA,13.9861111111111,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,1,"Western",5,9,204,1,"Media Award",NA
+2021,"Albania","Karma","Anxhela Peristeri","21","57",0,0,2,1,0,2,"10","112",11,1.30133333333333,512.578947368421,1,NA,1,"F",0,1,"Albanian",NA,NA,NA,NA,NA,0,TRUE,0,1,"Southern",24,26,0,NA,NA,0.6
+2021,"Australia","Technicolour","Montaigne","NA","NA",0,0,NA,0,0,1,"14","28",5,3.46875,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",22,19,4,NA,NA,1
+2021,"Austria","Amen","Vincent Bueno","NA","NA",0,0,NA,0,0,2,"12","66",5,1.70266666666667,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Central",34,30,0,NA,NA,0.583333333333333
+2021,"Azerbaijan","Mata Hari","Efendi","20","65",0,0,21,1,0,1,"8","138",14,1.306875,127.052631578947,0,NA,1,"F",0,1,"English","Azerbaijani",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",10,21,59,NA,NA,0.916666666666667
+2021,"Belgium","The Wrong Place","Hooverphonic","19","74",0,0,4,1,0,1,"9","117",11,1.70625,378.368421052632,0,NA,0,"Mixed",0,3,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",17,20,7,NA,NA,0.375
+2021,"Bulgaria","Growing Up Is Getting Old","VICTORIA","11","170",0,0,17,1,0,2,"3","250",13,1.01333333333333,86.9473684210526,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",15,6,7,NA,NA,0.333333333333333
+2021,"Croatia","Tick-Tock","Albina","NA","NA",0,0,NA,0,0,1,"11","110",10,1.296875,NA,1,NA,1,"F",0,1,"English","Croatian",NA,NA,NA,NA,1,TRUE,1,1,"Southern",20,24,30,NA,NA,0.5
+2021,"Cyprus","El Diablo","Elena Tsagrinou","16","94",0,0,1,1,0,1,"6","170",8,1.00875,104.210526315789,0,NA,1,"F",0,1,"English","Spanish",NA,NA,NA,NA,1,FALSE,1,0,"South-Eastern",5,4,238,NA,NA,0.6
+2021,"Czech Republic","omaga","Benny Cristo","NA","NA",0,0,NA,0,0,2,"15","23",3,10.52,NA,0,NA,1,"M",0,1,"English","Czech",NA,NA,NA,NA,1,TRUE,1,1,"Central",29,23,0,NA,NA,0.375
+2021,"Denmark","Ove Os Pa Hinanden","Fyr Og Flamme","NA","NA",0,0,NA,0,0,2,"11","89",17,1.98571428571429,NA,1,NA,0,"M",0,2,"Danish",NA,NA,NA,NA,NA,0,TRUE,1,1,"Northern",32,28,32,NA,NA,0.75
+2021,"Estonia","The Lucky One","Uku Suviste","NA","NA",0,0,NA,0,0,2,"13","58",2,3.87333333333333,NA,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",36,8,4,NA,NA,0.4375
+2021,"Finland","Dark Side","Blind Channel","6","301",0,1,16,1,0,2,"5","234",14,1.02866666666667,16.0789473684211,1,NA,0,"M",0,6,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",8,10,37,NA,NA,0.5
+2021,"France","Voila","Barbara Pravi","2","499",1,1,20,1,1,NA,"NA","NA",NA,NA,3.87894736842105,1,NA,1,"F",0,1,"French",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",3,18,318,2,"Artistic Award, Media Award",NA
+2021,"Georgia","You","Tornike Kipiani","NA","NA",0,0,NA,0,0,2,"16","16",10,12.8666666666667,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",39,37,0,NA,NA,0.583333333333333
+2021,"Germany","I Don't Feel Hate","Jendrik","25","3",0,0,15,1,1,NA,"NA","NA",NA,NA,398.894736842105,0,NA,1,"M",0,1,"English","German",NA,NA,NA,NA,1,TRUE,1,1,"Central",30,17,0,NA,NA,NA
+2021,"Greece","Last Dance","Stefania","10","170",0,1,10,1,0,2,"6","184",4,1.04066666666667,154.210526315789,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Southern",13,15,58,NA,NA,0.875
+2021,"Iceland","10 Years","Dadi og Gagnamagnid","4","378",1,1,12,1,0,2,"2","288",8,1.01076923076923,17.6315789473684,0,NA,0,"Mixed",0,6,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",11,1,50,NA,NA,0.5625
+2021,"Ireland","MAPS","Lesley Roy","NA","NA",0,0,NA,0,0,1,"16","20",7,6.41875,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Western",25,31,10,NA,NA,0.5
+2021,"Israel","Set Me Free","Eden Alene","17","93",0,0,3,1,0,1,"5","192",12,1.855625,260.210526315789,1,NA,1,"F",0,1,"English","Hebrew",NA,NA,NA,NA,1,TRUE,0,0,"South-Eastern",19,34,14,NA,NA,0.625
+2021,"Italy","Zitti E Buoni","Maneskin","1","524",1,1,24,1,1,NA,"NA","NA",NA,NA,3.21263157894737,1,NA,0,"Mixed",0,4,"Italian",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",1,11,81,NA,NA,NA
+2021,"Latvia","The Moon Is Rising","Samanta Tina","NA","NA",0,0,NA,0,0,2,"17","14",15,4.16,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",31,38,3,NA,NA,0.375
+2021,"Lithuania","Discoteque","The Roop","8","220",0,1,18,1,0,1,"4","203",1,1.015625,44.2105263157895,1,NA,0,"M",0,3,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Northern",9,7,301,NA,NA,0.5625
+2021,"Malta","Je Me Casse","Destiny","7","255",0,1,6,1,0,1,"1","325",16,1.00733333333333,5.10263157894737,0,NA,1,"F",0,1,"English","French",NA,NA,NA,NA,1,FALSE,1,0,"Western",6,25,363,NA,NA,0.5625
+2021,"Moldova","SUGAR","Natalia Gordienko","13","115",0,0,14,1,0,2,"7","179",7,2.52533333333333,409.947368421053,0,NA,1,"F",1,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"Eastern",23,22,17,NA,NA,0.625
+2021,"Netherlands","Birth Of A New Age","Jeangu Macrooy","23","11",0,0,23,1,1,NA,"NA","NA",NA,NA,328.368421052632,0,NA,1,"M",0,1,"English","Sranan Tongo",NA,NA,NA,NA,1,FALSE,1,1,"Western",33,32,0,NA,NA,0.4375
+2021,"North Macedonia","Here I Stand","Vasil","NA","NA",0,0,NA,0,0,1,"15","23",6,4.858125,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Southern",38,27,0,NA,NA,0.375
+2021,"Norway","Fallen Angel","TIX","18","75",0,0,22,1,0,1,"10","115",9,1.224375,69.9473684210526,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,1,"Northern",18,5,19,NA,NA,0.8125
+2021,"Poland","The Ride","RAFAL","NA","NA",0,0,NA,0,0,2,"14","35",6,12.9285714285714,NA,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",37,12,0,NA,NA,0.428571428571429
+2021,"Portugal","Love Is On My Side","The Black Mamba","12","153",0,0,7,1,0,2,"4","239",12,1.11466666666667,78.4210526315789,1,NA,0,"M",0,5,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Western",26,33,0,NA,NA,0.357142857142857
+2021,"Romania","Amnesia","ROXEN","NA","NA",0,0,NA,0,0,1,"12","85",13,2.276875,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Eastern",14,14,39,NA,NA,0.866666666666667
+2021,"Russia","Russian Woman","Manizha","9","204",0,1,5,1,0,1,"3","225",3,1.05875,171,1,NA,1,"F",0,1,"Russian","English",NA,NA,NA,NA,1,TRUE,0,0,"Eastern",12,36,23,NA,NA,0.933333333333333
+2021,"San Marino","Adrenalina","Senhit ft Flo Rida","22","50",0,0,26,1,0,2,"9","118",1,1.08666666666667,61.4736842105263,0,NA,0,"Mixed",1,2,"English","Italian",NA,NA,NA,NA,1,TRUE,0,0,"Western",7,2,237,NA,NA,0.2
+2021,"Serbia","Loco Loco","Hurricane","15","102",0,0,8,1,0,2,"8","124",9,1.14266666666667,215.473684210526,0,NA,0,"F",1,3,"Serbian","Spanish",NA,NA,NA,NA,1,TRUE,0,0,"Southern",16,35,11,NA,NA,0.75
+2021,"Slovenia","Amen","Ana Soklic","NA","NA",0,0,NA,0,0,1,"13","44",2,6.565625,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,1,"Central",35,29,0,NA,NA,0.375
+2021,"Spain","Voy A Quedarme","Blas Canto","24","6",0,0,13,1,1,NA,"NA","NA",NA,NA,491.526315789474,1,NA,1,"M",0,1,"Spanish",NA,NA,NA,NA,NA,0,TRUE,1,1,"Western",27,13,1,NA,NA,NA
+2021,"Sweden","Voices","Tusse","14","109",0,0,25,1,0,1,"7","142",4,1.104375,45.1052631578947,1,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,1,0,"Northern",21,16,105,NA,NA,0.9375
+2021,"Switzerland","Tout l'Univers","Gjon's Tears","3","432",1,1,11,1,0,2,"1","291",16,1.0075,16.0526315789474,0,NA,1,"M",0,1,"French",NA,NA,NA,NA,NA,0,FALSE,0,0,"Central",2,3,358,1,"Composer Award",0.3125
+2021,"Ukraine","Shum","Go_A","5","364",1,1,19,1,0,1,"2","267",15,1.015,14.1052631578947,0,NA,0,"Mixed",0,4,"Ukrainian",NA,NA,NA,NA,NA,0,TRUE,0,0,"Eastern",4,39,64,NA,NA,1
+2021,"United Kingdom","Embers","James Newman","26","0",0,0,9,1,1,NA,"NA","NA",NA,NA,393.684210526316,0,NA,1,"M",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,1,"Western",28,9,4,NA,NA,NA
 2019,"Albania","Ktheju tokes","Jonida Maliqi","17","90",0,0,2,1,0,2,"9","96",14,2.60294117647059,339.666666666667,1,NA,1,"F",0,1,"Albanian",NA,NA,NA,NA,NA,0,TRUE,0,1,"Southern",16,35,10,NA,NA,0.533333333333333
 2019,"Armenia","Walking Out","Srbuk","NA","NA",0,0,NA,0,0,2,"16","49",1,1.88235294117647,NA,0,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,FALSE,0,0,"South-Eastern",18,16,9,NA,NA,0.833333333333333
 2019,"Australia","Zero Gravity","Kate Miller-Heidke","9","284",0,1,25,1,0,1,"1","261",12,1.01058823529412,11.4444444444444,1,NA,1,"F",0,1,"English",NA,NA,NA,NA,NA,0,TRUE,0,0,"Western",10,34,2,1,"Artistic Award",1
